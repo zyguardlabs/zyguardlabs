@@ -41,74 +41,143 @@ With **6+ years of practical experience in Business Development & Digital Operat
 
 ---
 
-### Featured Projects
+### Desktop, Multimedia, Security & System Utilities
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/zyguardlabs/zyguard-flow-lite">zyguard-flow-lite</a> &nbsp;<img src="https://img.shields.io/badge/Open%20Source-MIT-22C55E?style=flat-square" alt="Open Source MIT" /></h4>
-      Universal Windows desktop control panel and screen-mirroring launcher for Android 5–15+ via <strong>ADB</strong>, <strong>scrcpy</strong>, Wi-Fi, and Tailscale — full <code>en/</code> and <code>id/</code> editions with 100% local processing.
+      Universal Windows desktop control panel &amp; screen-mirroring launcher for Android 5–15+ via ADB, scrcpy, Wi-Fi, and Tailscale — full <code>en/</code> &amp; <code>id/</code> editions.
       <br /><br />
       <code>PowerShell</code> · <code>ADB</code> · <code>scrcpy</code> · <code>Tailscale</code>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://myportfolio-aoe.pages.dev/#projects">WARUGA — Nexus Edition (GX Sound)</a></h4>
-      System-wide multimedia &amp; spatial audio engine featuring WASAPI Loopback capture via GStreamer, DBAP speaker analysis, OS-level device control, and 8K hardware decode (NVDEC / D3D11 / VAAPI).
+      <h4>Zyguard Flow &nbsp;<img src="https://img.shields.io/badge/Status-In%20Development-F59E0B?style=flat-square" alt="In Development" /></h4>
+      Next-generation cross-device desktop control center for Android, iOS &amp; PC-to-PC workflows with multi-language UI and native system integration.
       <br /><br />
-      <code>Tauri v2</code> · <code>Rust</code> · <code>SvelteKit</code> · <code>GStreamer</code> · <code>WASAPI</code> · <code>DPAPI</code>
+      <code>Tauri v2</code> · <code>Rust</code> · <code>TypeScript</code> · <code>Vite</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h4><a href="https://myportfolio-aoe.pages.dev/#projects">WARUGA — Nexus Edition (GX Sound)</a></h4>
+      System-wide multimedia &amp; spatial audio engine with WASAPI Loopback capture via GStreamer, DBAP speaker analysis, OS device control, and 8K hardware decode.
+      <br /><br />
+      <code>Tauri v2</code> · <code>Rust</code> · <code>SvelteKit</code> · <code>GStreamer</code> · <code>WASAPI</code>
+    </td>
+    <td width="50%" valign="top">
       <h4><a href="https://myportfolio-aoe.pages.dev/#projects">HADES CORE — Ghost Note &amp; Premium</a></h4>
-      Desktop multimedia &amp; creator toolkit with FFmpeg ProRes presets, real-time network &amp; system diagnostics, system cleaner, Cloudflare WARP integration, and encrypted device-bound licensing.
+      Hybrid desktop video toolkit with FFmpeg ProRes presets, real-time network waveform diagnostics, system cleaner, Cloudflare WARP, and AES-256-GCM licensing.
       <br /><br />
       <code>Python</code> · <code>PySide6</code> · <code>FFmpeg</code> · <code>AES-256-GCM</code> · <code>psutil</code>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4><a href="https://myportfolio-aoe.pages.dev/#projects">HADES MASTER — ZYGUARD M1</a></h4>
-      Enterprise orchestration &amp; command center with asymmetric cryptographic licensing, kill-switch heartbeat, Three.js 3D globe tracking, mTLS zero-trust networking, and VERA multi-LLM Gateway.
+      Enterprise orchestration &amp; command center featuring asymmetric cryptographic licensing, kill-switch heartbeat, Three.js 3D globe, mTLS, and VERA multi-LLM Gateway.
       <br /><br />
-      <code>React</code> · <code>Tauri</code> · <code>Three.js</code> · <code>Rust</code> · <code>PostgreSQL</code> · <code>Redis</code> · <code>Docker</code>
+      <code>React</code> · <code>Tauri</code> · <code>Three.js</code> · <code>Rust</code> · <code>PostgreSQL</code> · <code>Docker</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>Toolkit Optimasi Universal</h4>
+      Modular 11-tool Windows system maintenance &amp; performance suite covering safe cleanup, laptop health checks, live-ready mode, network refresh, and WinSxS rollback.
+      <br /><br />
+      <code>PowerShell</code> · <code>Windows CLI</code> · <code>System Diagnostics</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>Zyguard Library — Interactive Code Runner</h4>
-      Educational publishing platform featuring structured rich-text authoring and an in-browser Python execution runner powered by Pyodide &amp; CodeMirror.
+      <h4>Pintasan Optimasi</h4>
+      Standalone Windows GUI &amp; CLI optimization shortcuts for safe cache cleaning, dev-server cleanup, Wi-Fi reset, and Windows Update cache recovery.
       <br /><br />
-      <code>Pyodide</code> · <code>CodeMirror</code> · <code>Tiptap</code> · <code>Better Auth</code> · <code>Drizzle ORM</code> · <code>Cloudflare Workers</code>
+      <code>PowerShell GUI</code> · <code>Python</code> · <code>Windows Automation</code>
     </td>
     <td width="50%" valign="top">
-      <h4>HIMATIKA UNSIA Campus &amp; Connect</h4>
-      Student organization digital campus portal and community management system built with full-stack TypeScript, edge databases, and automated Playwright E2E testing.
+      <h4>Security &amp; Anomaly Telemetry Suite</h4>
+      Automated cyber &amp; data-leak anomaly detection engine utilizing Isolation Forest machine learning and Z-Score statistical anomaly analyzers.
       <br /><br />
-      <code>SvelteKit</code> · <code>Cloudflare Workers</code> · <code>PostgreSQL</code> · <code>Playwright</code> · <code>CodeIgniter 4</code>
+      <code>Python</code> · <code>Isolation Forest</code> · <code>Z-Score</code> · <code>Docker</code>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h4>Enterprise Mobile Apps &amp; Rust Backend</h4>
-      Cross-platform mobile suite (<em>CAP-Plus</em>, <em>CFS-Enterprise</em>, <em>CFS-Finance-X</em>, <em>SAFINGO</em>, <em>Z-TAP</em>) with <code>siskopatuh_gateway</code> integration and high-performance Rust REST APIs.
-      <br /><br />
-      <code>Flutter</code> · <code>Dart</code> · <code>Rust (Axum, SQLx)</code> · <code>Argon2/JWT</code> · <code>PostgreSQL</code>
-    </td>
     <td width="50%" valign="top">
       <h4>NALURI ONE — Inclusive App Architecture</h4>
-      Product leadership and mobile system architecture for an inclusive accessibility application across Android &amp; iOS, covering technical blueprint and implementation roadmap.
+      Product leadership, inclusive mobile system architecture (Android &amp; iOS), and PWA prototype for disability accessibility (ToT AI4SDGs).
       <br /><br />
-      <code>Product &amp; System Lead</code> · <code>Mobile Architecture</code> · <code>Android &amp; iOS</code>
+      <code>Product &amp; System Lead</code> · <code>PWA</code> · <code>Android &amp; iOS</code>
     </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
-### Production Web Platforms & Brand Ecosystem
+---
+
+### Mobile Apps & Enterprise Backend Systems
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>CAP-Plus</h4>
+      Cross-platform mobile application engineered for enterprise operational workflows and integrated service management.
+      <br /><br />
+      <code>Flutter</code> · <code>Dart</code> · <code>Android &amp; iOS</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>CFS-Enterprise</h4>
+      Enterprise mobile platform supporting internal operational tracking, team coordination, and backend API synchronization.
+      <br /><br />
+      <code>Flutter</code> · <code>Dart</code> · <code>REST API</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>CFS-Finance-X</h4>
+      Dedicated mobile finance client for structured financial reporting, transaction monitoring, and enterprise ledger integration.
+      <br /><br />
+      <code>Flutter</code> · <code>Dart</code> · <code>Finance Ops</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>SAFINGO</h4>
+      Cross-platform mobile application built for streamlined field service execution and real-time operational connectivity.
+      <br /><br />
+      <code>Flutter</code> · <code>Dart</code> · <code>Mobile Architecture</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Z-TAP</h4>
+      Lightweight mobile utility and smart access application designed for fast, reliable cross-platform interaction.
+      <br /><br />
+      <code>Flutter</code> · <code>Dart</code> · <code>Android &amp; iOS</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>Cahaya Core &amp; Rust Backend API</h4>
+      Shared core library (<code>cahaya_core</code>) and high-performance backend REST API server with Argon2 password hashing, JWT auth, and SQLx database pooling.
+      <br /><br />
+      <code>Rust</code> · <code>Axum</code> · <code>SQLx</code> · <code>Argon2/JWT</code> · <code>PostgreSQL</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>SISKOPATUH Gateway</h4>
+      Dedicated integration gateway service handling secure data exchange and compliance synchronization with external pilgrimage reporting systems.
+      <br /><br />
+      <code>API Gateway</code> · <code>Rust</code> · <code>Compliance Integration</code>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
+</table>
+
+---
+
+### Web Platforms, Campus & Digital Commerce
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://cahayaintansemesta.com/">Cahaya Intan Semesta</a> &nbsp;<img src="https://img.shields.io/badge/Live-Production-0EA5E9?style=flat-square" alt="Live Production" /></h4>
-      Corporate Holding Group web platform showcasing group business pillars, subsidiary travel portfolio, careers, and press portal.
+      Corporate Holding Group web platform showcasing group business pillars, subsidiary portfolio, careers, and press releases.
       <br /><br />
       <code>HTML/CSS/JS</code> · <code>Cloudflare Pages &amp; Functions</code> · <code>cahayaintansemesta.com</code>
     </td>
@@ -132,6 +201,29 @@ With **6+ years of practical experience in Business Development & Digital Operat
       <br /><br />
       <code>React</code> · <code>React Router</code> · <code>TypeScript</code> · <code>Vite</code> · <code>Cloudflare Workers</code>
     </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>HIMATIKA UNSIA Digital Campus &nbsp;<img src="https://img.shields.io/badge/Status-In%20Development-F59E0B?style=flat-square" alt="In Development" /></h4>
+      Student organization digital campus web portal built with SvelteKit, Tailwind CSS, edge runtime, Drizzle ORM, and automated Playwright E2E tests.
+      <br /><br />
+      <code>SvelteKit</code> · <code>Cloudflare Workers</code> · <code>Drizzle ORM</code> · <code>PostgreSQL</code> · <code>Playwright</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>HIMATIKA Connect &nbsp;<img src="https://img.shields.io/badge/Status-In%20Development-F59E0B?style=flat-square" alt="In Development" /></h4>
+      Student organization collaboration &amp; kanban portal engineered with PHP 8.2, CodeIgniter 4, CSP security, and modular REST endpoints.
+      <br /><br />
+      <code>PHP 8.2</code> · <code>CodeIgniter 4</code> · <code>MySQL / MariaDB</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Zyguard Library — Interactive Code Runner</h4>
+      Educational publishing platform featuring structured TipTap rich authoring, Better Auth, and an in-browser Python runner powered by Pyodide &amp; CodeMirror.
+      <br /><br />
+      <code>Pyodide</code> · <code>CodeMirror</code> · <code>Tiptap</code> · <code>Drizzle ORM</code> · <code>Cloudflare Workers</code>
+    </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
