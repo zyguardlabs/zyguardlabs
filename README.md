@@ -33,11 +33,12 @@ With **6+ years of practical experience in Business Development & Digital Operat
 
 ### Certifications & Credentials
 
-- **Google** — *Gemini Certified Student (University)* *(Accredible Verified)*
-- **Google** — *Gemini Certification for Students (K12)* *(ExceedLMS Verified)*
-- **Anthropic** — *Claude 101* & *AI Fluency for Students*
-- **IBM** — *AI Fundamentals* *(Credly Verified)*
-- **UNSIA** — *Digital Learning & LMS Mastery* (`CERT-LMS-2026-2215`)
+- **Google** — *Gemini Certified Student (University)* — [Verify on Accredible](https://edu.google.accredible.com/profile/fajarmauludin593322/wallet)
+- **Google** — *Gemini Certification for Students (K12)* — [Verify on ExceedLMS](https://edu.exceedlms.com/student/award/eSYdcGDE4e4XzfvAuPpySWDr)
+- **Anthropic** — *Claude 101* — [Verify on Anthropic Academy](https://academy.claude.com/verify/2e37359bd632ee9dadfb6f352940cf33)
+- **Anthropic** — *AI Fluency for Students* — [Verify on Anthropic Academy](https://academy.claude.com/verify/68f110807e3c7a3e7c4cac5005ebefa6)
+- **IBM** — *AI Fundamentals* — [Verify on Credly](https://www.credly.com/go/wccmyH89)
+- **UNSIA** — *Digital Learning & LMS Mastery* — `CERT-LMS-2026-2215`
 
 ---
 
