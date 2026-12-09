@@ -211,20 +211,11 @@ With **6+ years of practical experience in Business Development & Digital Operat
       <code>SvelteKit</code> · <code>Cloudflare Workers</code> · <code>Drizzle ORM</code> · <code>PostgreSQL</code> · <code>Playwright</code>
     </td>
     <td width="50%" valign="top">
-      <h4>HIMATIKA Connect &nbsp;<img src="https://img.shields.io/badge/Status-In%20Development-F59E0B?style=flat-square" alt="In Development" /></h4>
-      Student organization collaboration &amp; kanban portal engineered with PHP 8.2, CodeIgniter 4, CSP security, and modular REST endpoints.
-      <br /><br />
-      <code>PHP 8.2</code> · <code>CodeIgniter 4</code> · <code>MySQL / MariaDB</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <h4>Zyguard Library — Interactive Code Runner</h4>
       Educational publishing platform featuring structured TipTap rich authoring, Better Auth, and an in-browser Python runner powered by Pyodide &amp; CodeMirror.
       <br /><br />
       <code>Pyodide</code> · <code>CodeMirror</code> · <code>Tiptap</code> · <code>Drizzle ORM</code> · <code>Cloudflare Workers</code>
     </td>
-    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
