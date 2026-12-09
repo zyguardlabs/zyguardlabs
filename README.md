@@ -4,7 +4,7 @@
   <br /><br />
 
   <a href="https://myportfolio-aoe.pages.dev/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Fajar+Mauludin+(JAY+%2F+ZYGUARD)+%E2%80%94+Software+Engineer;Cybersecurity+Architect+%7C+Systems+%26+Multimedia+Engineering;Rust+%2B+Tauri+%7C+SvelteKit+%7C+TypeScript+%7C+Python+%7C+Cloudflare" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=38BDF8&center=true&vCenter=true&width=840&lines=Fajar+Mauludin+(JAY+%2F+ZYGUARD)+%E2%80%94+Software+Engineer;Cybersecurity+Architect+%7C+Systems+%26+Multimedia;Rust+%2B+Tauri+%7C+SvelteKit+%7C+TypeScript+%7C+Python+%7C+Cloudflare" alt="Typing SVG" />
   </a>
 
   <br />
