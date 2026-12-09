@@ -63,6 +63,39 @@ I'm **Fajar Mauludin (JAY / ZYGUARD)** — a **Full-Stack Software Engineer & Cy
   </tr>
 </table>
 
+### Production Web Platforms & Brand Ecosystem
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://cahayaintansemesta.com/">Cahaya Intan Semesta</a> &nbsp;<img src="https://img.shields.io/badge/Live-Production-0EA5E9?style=flat-square" alt="Live Production" /></h4>
+      Corporate Holding Group web platform showcasing group business pillars, subsidiary travel &amp; hospitality portfolio, career portal, and press releases.
+      <br /><br />
+      <code>Web Platform</code> · <code>Corporate Holding</code> · <code>cahayaintansemesta.com</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://cahayaintanwisata.com/">Cahaya Intan Wisata</a> &nbsp;<img src="https://img.shields.io/badge/Live-Production-0EA5E9?style=flat-square" alt="Live Production" /></h4>
+      Official Umrah, Special Hajj &amp; Travel web platform featuring package catalogs, transport services, mobile companion integration, and live customer support.
+      <br /><br />
+      <code>Web Platform</code> · <code>Travel &amp; Pilgrimage</code> · <code>cahayaintanwisata.com</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://nbwtours.com/">NBW Tours &amp; Travel</a> &nbsp;<img src="https://img.shields.io/badge/Live-Production-0EA5E9?style=flat-square" alt="Live Production" /></h4>
+      Umrah, Special Hajj &amp; Tourism booking portal with structured travel packages, fleet options, mobile app integration, and real-time customer service.
+      <br /><br />
+      <code>Web Platform</code> · <code>Tourism &amp; Pilgrimage</code> · <code>nbwtours.com</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://ayouandco.com/">Ayou&amp;Co</a> &nbsp;<img src="https://img.shields.io/badge/Status-In%20Development-F59E0B?style=flat-square" alt="In Development" /></h4>
+      Modern fashion brand storefront &amp; digital commerce ecosystem featuring product catalog, brand center, media pipeline, and customer loyalty workflows.
+      <br /><br />
+      <code>TypeScript</code> · <code>React</code> · <code>Cloudflare Workers</code> · <code>E-Commerce</code>
+    </td>
+  </tr>
+</table>
+
 ---
 
 ### Core Tech Stack
