@@ -61,8 +61,8 @@ Software Developer & System Architect focused on **cross-device desktop tools, e
 ### GitHub Stats & Activity
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=zyguardlabs&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=0EA5E9&text_color=E2E8F0&ring_color=38BDF8" alt="zyguardlabs GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zyguardlabs&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0" alt="Top Languages" />
+  <img src="https://img.shields.io/github/followers/zyguardlabs?label=Followers&style=for-the-badge&logo=github&color=0EA5E9&labelColor=0D1117" alt="GitHub Followers" />
+  <img src="https://img.shields.io/github/stars/zyguardlabs?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&logo=github&color=38BDF8&labelColor=0D1117" alt="GitHub Stars" />
 </div>
 
 <div align="center">
